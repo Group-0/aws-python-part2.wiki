@@ -1,0 +1,1 @@
+Welcome to our wiki! Navigate to find the respective page you are looking for.
